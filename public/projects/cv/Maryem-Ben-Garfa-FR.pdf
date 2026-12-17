@@ -1,742 +1,90 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
-/Outlines 11 0 R
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 3 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Contents 4 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Resources <<
-/Font 5 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
-/Annots [ 9 0 R 10 0 R ]
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Length 12200
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/maryem-garfa-38800615a)
+>> /Border [ 0 0 0 ] /Rect [ 89.9874 757.6698 257.8915 768.5898 ] /Subtype /Link /Type /Annot
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 48.51969 789.2126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 142.4581 0 Td (MARYEM BEN GARFA) Tj T* -142.4581 0 Td ET
-Q
-Q
-q
-1 0 0 1 48.51969 775.2126 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 3 Tm /F1 11 Tf 14 TL 116.5461 0 Td (Ingénieure en génie logiciel | Développeuse Full-Stack) Tj T* -116.5461 0 Td ET
-Q
-Q
-q
-1 0 0 1 48.51969 772.2126 cm
-Q
-q
-1 0 0 1 48.51969 750.2126 cm
-q
-BT 1 0 0 1 0 13.5 Tm 78.07261 0 Td 11 TL /F1 8.5 Tf .266667 .266667 .266667 rg (Tél : +216 26 868 786 | Email : Maryembengarfa@gmail.com | Mornag, Ben Arous, Tunisie) Tj  T* -21.85351 0 Td (LinkedIn : linkedin.com/in/maryem-garfa-38800615a | Portfolio : maryem-ben-garfa-portfolio.vercel.app) Tj T* -56.21910 0 Td ET
-Q
-Q
-q
-1 0 0 1 48.51969 730.2126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFIL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 728.4126 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 498.2362 0 l S
-Q
-Q
-q
-1 0 0 1 48.51969 677.2126 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 38.2 Tm /F1 9 Tf 11.8 TL .104072 Tw (Ingénieure en génie logiciel et développeuse Full-Stack avec plus de 4 ans d'expérience en développement web. Maîtrise de) Tj T* 0 Tw 3.870402 Tw (React.js, Next.js, WordPress et des technologies back-end, avec une expérience dans la conception d'interfaces) Tj T* 0 Tw .441889 Tw (responsives, l'intégration d'API et le développement de solutions web modernes. Curieuse et adaptable, je suis motivée par) Tj T* 0 Tw (les nouveaux défis techniques et l'apprentissage continu.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 657.2126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (COMPÉTENCES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 655.4126 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 498.2362 0 l S
-Q
-Q
-q
-1 0 0 1 48.51969 523.6126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 115.1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (Front-end) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 115.1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (React.js, Next.js, JavaScript, TypeScript, React Native, Gatsby, Three.js) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 100.9 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (Back-end) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 100.9 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (Node.js, Express.js, NestJS, Python, FastAPI) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 86.7 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (Bases de données) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 86.7 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (PostgreSQL, MySQL, MongoDB) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 72.5 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (ORM / ODM) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 72.5 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (Prisma, Mongoose) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 58.3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (API et intégration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 58.3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (REST API, GraphQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 44.1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (UI et Styling) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 44.1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (HTML5, CSS3, Sass, Tailwind CSS, Material UI, Bootstrap) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 29.9 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (CMS et E-commerce) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 29.9 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (WordPress, WooCommerce, Shopify, PrestaShop, ACF, Elementor, WPBakery) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 15.7 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (Design) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 15.7 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (Figma, Photoshop) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 1.5 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F2 8.5 Tf 11.2 TL (Outils de développement) Tj T* ET
-Q
-Q
-q
-1 0 0 1 130.3937 1.5 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.5 Tf 11.2 TL (Git, GitHub, Docker) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 503.6126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (EXPÉRIENCE PROFESSIONNELLE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 501.8126 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 498.2362 0 l S
-Q
-Q
-q
-1 0 0 1 48.51969 482.8126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Stage PFE \226 Développeuse Full-Stack \226 BMERCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (02/2026 \226 08/2026) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 471.6126 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F3 8.5 Tf 11.2 TL (Projet : Plateforme web et mobile de gestion de rendez-vous médicaux avec assistance intelligente) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 459.8126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Développement des fonctionnalités de gestion des rendez-vous et des dossiers patients) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 447.0126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Intégration de fonctionnalités d'intelligence artificielle et de traitement de documents) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 434.2126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Mise en place d'une architecture IA locale avec Python, FastAPI, Llama 3 et Ollama) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 421.4126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Développement d'un module d'évaluation des performances des agents IA) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 409.2126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Technologies :) Tj /F1 8.5 Tf ( NestJS, Next.js, React Native, Python, FastAPI, Llama 3, Ollama, PostgreSQL, Prisma, Docker) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 407.2126 cm
-Q
-q
-1 0 0 1 48.51969 392.2126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-BT 1 0 0 1 0 2.3 Tm 12 TL /F2 9.7 Tf 0 0 0 rg (Développeuse Web & E-commerce \226 Tanitoss) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (05/2022 \226 06/2026) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 380.4126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Conception et développement de sites web et e-commerce) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 367.6126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Développement et personnalisation de thèmes WordPress) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 354.8126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Optimisation des performances, du SEO et du responsive design) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 342.0126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Intégration et configuration de plugins, déploiement et maintenance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 329.2126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Développement et personnalisation de fonctionnalités e-commerce) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 317.0126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Technologies :) Tj /F1 8.5 Tf ( WordPress, WooCommerce, PrestaShop, PHP, JavaScript, HTML5, CSS3, ACF, Elementor, WPBakery, Bootstrap) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 305.8126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Projets :) Tj /F1 8.5 Tf ( Amessia, Mozbox, Izidem, IGTS, Lucea, Mayla, Beitalhikma) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 303.8126 cm
-Q
-q
-1 0 0 1 48.51969 288.8126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Développeuse Front-End React.js \226 Wereact) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (12/2020 \226 12/2021) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 277.0126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Développement de composants UI réutilisables et responsive multi-appareils) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 264.2126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Mise en place et validation de formulaires ; conception de la structure de l'application ; consommation d'API GraphQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 252.0126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Technologies :) Tj /F1 8.5 Tf ( React.js, Sass, GitHub, TypeScript, Material UI, Gatsby, Tailwind, GraphQL, Formik, Lodash) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 240.8126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Projets :) Tj /F1 8.5 Tf ( Packfast, Diagoriente, Guide Zephyr, Packshop) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 238.8126 cm
-Q
-q
-1 0 0 1 48.51969 223.8126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Projet de Fin d'Études \226 Stagiaire Développeuse \226 Wereact) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (02/2020 \226 09/2020) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 212.0126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Création d'une application web de gestion de projets inspirée de Trello et Jira) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 199.8126 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.2 TL /F2 8.5 Tf 0 0 0 rg (Technologies :) Tj /F1 8.5 Tf ( React.js, Node.js, Express.js, Redux, MongoDB, Mongoose, REST API, Sass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 197.8126 cm
-Q
-q
-1 0 0 1 48.51969 182.8126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Stage de Perfectionnement \226 Wereact) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (01/2020 \226 02/2020) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 171.0126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Mini-projet : site web pour librairie en ligne \(React.js, Firebase\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 168.0126 cm
-Q
-q
-1 0 0 1 48.51969 153.0126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Stage d'Initiation \226 Managys) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 21.31795 0 Td (01/2018 \226 02/2018) Tj T* -21.31795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 141.2126 cm
-q
-BT 1 0 0 1 2 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg <7f> Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 2.8 Tm /F1 9 Tf 11.8 TL (Mini-projet : site web e-commerce pour matériel informatique \(HTML, CSS, Bootstrap, jQuery\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 121.2126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PARCOURS UNIVERSITAIRE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 119.4126 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 498.2362 0 l S
-Q
-Q
-q
-1 0 0 1 48.51969 100.4126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Diplôme d'ingénieur en Génie Logiciel \226 École Supérieure Privée d'Ingénieur) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 46.33795 0 Td (2022 \226 2026) Tj T* -46.33795 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 85.4126 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F2 9.7 Tf 12 TL (Licence Appliquée en Développement des Systèmes d'Informations \226 ISET Zaghouan) Tj T* ET
-Q
-Q
-q
-1 0 0 1 401.8583 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 76.36195 0 Td (2020) Tj T* -76.36195 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 48.51969 65.4126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (LANGUES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 48.51969 63.6126 cm
-q
-.8 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 498.2362 0 l S
-Q
-Q
-q
-1 0 0 1 48.51969 47.8126 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F1 9 Tf 11.8 TL (Français : B2 | Anglais : B1 | Arabe : Langue maternelle) Tj T* ET
-Q
-Q
- 
-
-endstream
 endobj
 5 0 obj
 <<
-/F1 6 0 R
-/F2 7 0 R
-/F3 8 0 R
+/A <<
+/S /URI /Type /Action /URI (https://maryem-ben-garfa-portfolio.maryembengarfa.workers.dev/)
+>> /Border [ 0 0 0 ] /Rect [ 88.9682 746.3698 322.092 757.2898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Annots [ 4 0 R 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/Author (Maryem Ben Garfa) /CreationDate (D:20261217194613+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261217194613+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (CV Maryem Ben Garfa) /Trapped /False
 >>
 endobj
 9 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 143.95779 750.7126 300.79129 761.2126 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/URI (https\072\057\057linkedin\056com\057in\057maryem\055garfa\05538800615a)
->>
-/P 3 0 R
+/Count 1 /Kids [ 6 0 R ] /Type /Pages
 >>
 endobj
 10 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 345.99429 750.7126 490.53679 761.2126 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/URI (https\072\057\057maryem\055ben\055garfa\055portfolio\056vercel\056app\057)
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3192
 >>
-/P 3 0 R
->>
-endobj
-11 0 obj
-<<
->>
-endobj
-12 0 obj
-<<
-/Producer (pypdf)
-/Title (Maryem Ben Garfa \055 CV)
-/Author (Maryem Ben Garfa)
->>
+stream
+Gb!#^>Edc%&q801d*iKXAK8nG`aiGBR=PYn(^P(1];Klc7K^dMbH^EEV"3QT-"AVf_$!Nq,ZTK#datVhrjl=RaFsRqrUo=Z>n,2:-:ZWS_g@&R_a_O%C(0!JItnh9g)d9FCr>jZ*kVM4$uB@mXWaHK3hBt-_lh]'7e-*k%#1,/=3tmr@p94cEbl-,O\;6ks*p"<\n^#ogNpV;Iuf?Ad.!ZJatN76IG/G<0Wh<lCsHL&Z[`0\8`6OM>2aR&EH'!4)H0$ke-bYi4=:I4Sl.DN//R-`#9ITpUPPe!U1P;HQ\0td%pDN,B/g,==b`2oWYl[(CfE1SGoVu])-m9=HH];b7`.&nJl2.RrQE&1!b@l1o6;lml&b[ocGqc3P5(XHB0%Ck0RQ(9,'9i>[7%M4=H96Y0GakWg+7WEP?*K'+uN"B:`!4^kP`35%s*Hh;B`WQGb/W\fHFEd[U[g9*Dqm<aZU.O?U@p]!50pk7/8(IHqe+j'9=5K/;sm`e0;94!l?2LgKN<T[`6u-p\N]XX0&"qC>dWQ*dWFMTD-Ua^O6ouGN[&MeI8MD\8W(R_=kYs\4c4>D,so@hOVZ3Bc8=QIl0'1g>P?!kWq$kPJ-sJa<U@T'Vke)-o`U]iS];O8+MY,dEkqs('g5U0L8KVCk0XFAN,G`$ot#l*_h?f:Pk\\hnWsok]:q:Q,f(p9SH<)W'C[^B-@f\PekHYcs5"<;U-D]+\]NTK8#/p0TA@T%]D#F]iKDuK*D@Gap2u-;F_5jCe*G-EPh.3cepO8!q$`s)3rqC:)W`j\"i[1;_D_tE0c=e(Vu/@n;p0HTH_4)<),&$'jRYe:9##",SLe:A/rrOq?@J-9V=CAfV9FLU56bR)@AanOJe/(UsI`,pM?N:\Sb#4_$,[i(m$EpaHRm@_dSoN3h(7tlWap?h<ji('o[p-]BdI%5:QSi*!O!jfc?/n`GjBQP*Ppd?E$fdB%*!60du_#&Pg\C-/m.bL3D5@n0Oe25A!bj7\@dIacAXq4)LmSXp9Rd49RM1`*dOD"YSar&P5Y?YW=g:T?Fc?9=H/YitnhT/a$fQpa&@68ImqZLH@\n$T3b$1PjP*NhfIOCV?'F`ksQH&s4Tom!\/57=lgJQ>M(BU^eJ&E:ebjMs_^^4Am2#VZouCBo(B3!W!%9>QS!QC$b._/n:dfU\oH.$7Hao-"J^i?r?JJ]729)qK3J&,u?)L0tboG,!`8L-N\n]@7UGH(*RcKF"*N.p<5ON.Aee4G#qSZP_F'nd-/W.`1r"1=)SI,U`pb6O$]m3&*!*sf=Frfq.M@klh$PLr%`!lA53\\BK)#Cn9`tE,OeEnA@;TW:Um%>@h<!M((&EZGp"$CFk"hd`=?FOeMG?q70F>CYV9%`,/AlCrJjq@*Z)pTVLpPh1?uM_5<PJ,Rk&2;9M"-m"YTEg!84B#7VNu3!;b8-Ve]SG0c2)L=)K17cG!sj2og(LN-%,70$o%ieU9e,]91GA^#;0M)o-!@qXZ-VQOfo.P3E)2.kTs*af6)Tp(Vsor)_9m^Er[ra`P$I(ppkuGE$dXTuTt]"N*%D]`YOhI'mq5;S:6u%[('fRsN?!.>=R-idr,a\raSi2#<m%T?+B'==0\;:eXZUkiT9gk&,sl`TaV+B!^Q'.iTJeC/p6&"7JR8Fc_1"@*f3Z82:,KLADKqJ0\+6Gq/DlA\8ng680mn"f/.3qW%,YWb"#R\t4F@6[Ge2H6NIoZBEeQb1Dhd^:otXV_5!Wh<t3qFKq*98G9[YTeD+dPcE`1=P&@2;otd%R;gLU0JV&[$'R2dU^GmlTuHR<.bKR-+R(NS0A'TG<XRJLZ:AZGhNJ0(AKH#X)N'16dmHW+]ML23=/aItMcCDe1Q]aTA.@Cqk;B-Br2mVV,PdFIJYWDUdMU+kaR!O.@QKcXabiTN`nT2r/N#J5Y72_A4^%It\dkYI,02$p&`dCG\(XA&eV1,Il[Y+"QJqgh`#][5'-ER;cEd!kedOX?SupL?-(Mq2/5Nm`6p\G0VRNbq34VG?%/:R3H*I_(@B%bV"`f(*<_:@F#^qjB*D(_2JdL7c9N^hTh21cB1Z<*TF>Ql"]$X?tj-Ti8(HFS*/VWI![SjNjR-M/.'VsAY/tupF\>i,]'[a%q0nX[m[4<NdBjTl;&]b\Q+q>)8T4HF?80K#OpYokJ`ol;DS#.^a?Inc&P2o/bD0'oNmVcaJ4&V>FHRY1cf%F`uR%@(A;btkIgt1c;L/M8>\FZAU+fbkor&Var_,Tm]a-])X;<nIVcoM$\%Y61cWDDVMne)MEM8g/@bh0g<]DY\`.g=cn^&6WbpQiML]Uu5lA(@X^pV'g2?YQV4KV)ZIP2XWDm]mM-S_1ilHY%+ulp)PY7pHUnL],UeZ$\n37)6d]6+1&r#b(?A8D#5F+qdfi*(^a.>C0kK?dJ(),fiX3U_#n&&<&:S'`D5?eiY=1HN?DVM:8O+OQXTC:A2$p+"qG9D76\Z.*(ib.Di(#B=4@opSWo');/oGk3g1i/nDPd#5/$\c6l$([$GME2c*;+2Eg%agd?Z&3AVmY0)#J^Lm>Fu`#SCsNFjgTs5ZNKihdJg`HqLW&Xj9;BTW:P-4<g.K5m'slp?!0Cd9^h0Uoa'/Og,?o&[_<n<h21A(K.dG%,:U/$=A'Suq!EmNeg:/pNN&Y1Ga1dDA3mT8?[?<Qf?,(t0VcdXaWhQlP9s\E9@!N-cR]\Regs.a,:#<fQme!FK/V\TR4k4o;<CRC,UPD`u0tBpL*F\??'5Xdk.f9jG&'l_'MPf6UqQm')RW7X9&S<dr1J,G)n'@,i(DSgb]eTQ6,9)Q^$6$*dl3"C:\:%Tk#Fd-CFnqP"/43)a.[<HZ8DKlf@$,h!QlY;,_XCQ(FD`0U#7e`*/X?I]J;EW`!g5#M^<^UkAKA?K7qgA(^A-&!'3kiFb:F7&ZX]DYKQf]q=-okq?jc-B'YD<t6X=#I9aCO3mm?rV.53E6ONeH\m>?OUgibE]m<,U`IOTP0GL?PLU-XV^.Bk=BeF%/CR=\l4Af;kD\^qIR4kbZAZP\n&A?Ba+f1g:>rlGS*O(I?BU-;D2:"6g3*o0gpMSl&;McbXBlK<S&i1Eg!9,lZ]gf*;Eo4IAF6?m<j(hf-E07"2?m+eRLA#^)N/Q$;M#pV/[pX/k5:qLWu3>UP`>'%+;c9Q)-+a_eH?bJ@@T0khZ7>[Y"SG~>endstream
 endobj
 xref
-0 13
+0 11
 0000000000 65535 f 
-0000000015 00000 n 
-0000000081 00000 n 
-0000000140 00000 n 
-0000000364 00000 n 
-0000012617 00000 n 
-0000012668 00000 n 
-0000012775 00000 n 
-0000012887 00000 n 
-0000013002 00000 n 
-0000013221 00000 n 
-0000013444 00000 n 
-0000013466 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000518 00000 n 
+0000000730 00000 n 
+0000000958 00000 n 
+0000001026 00000 n 
+0000001315 00000 n 
+0000001374 00000 n 
 trailer
 <<
-/Size 13
-/Root 1 0 R
-/Info 12 0 R
+/ID 
+[<0b86521c81a7013c7252f502c8308ef0><0b86521c81a7013c7252f502c8308ef0>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 11
 >>
 startxref
-13567
+4658
 %%EOF
