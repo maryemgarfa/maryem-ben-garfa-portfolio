@@ -1,8 +1,6 @@
-import { Silkscreen, Pixelify_Sans, Cairo, Inter, Caveat } from 'next/font/google'
+import { Space_Grotesk, Cairo, Caveat } from 'next/font/google'
 import './globals.css'
-const px = Silkscreen({ weight: ['400', '700'], subsets: ['latin'], variable: '--px' })
-const sans = Pixelify_Sans({ subsets: ['latin'], variable: '--sg' })
-const ui = Inter({ subsets: ['latin'], variable: '--ui' })
+const ui = Space_Grotesk({ subsets: ['latin'], variable: '--ui' })
 const hand = Caveat({ subsets: ['latin'], variable: '--hand' })
 const ar = Cairo({ subsets: ['arabic', 'latin'], variable: '--ar' })
 
@@ -17,17 +15,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fr" data-theme="dark" suppressHydrationWarning>
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              "try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rv-on')}catch(e){}",
-          }}
-        />
-      </head>
+    <html lang="en" suppressHydrationWarning>
       <body
-        className={`${px.variable} ${sans.variable} ${ui.variable} ${hand.variable} ${ar.variable}`}
+        className={`${ui.variable} ${hand.variable} ${ar.variable}`}
       >
         {children}
         <script
